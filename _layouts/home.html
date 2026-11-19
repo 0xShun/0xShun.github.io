@@ -59,7 +59,7 @@ layout: default
               {% assign post_description = "No description available." %}
             {% endif %}
 
-            <p class="home-post-description">{{ post_description | truncatewords: 8 | escape }}</p>
+            <p class="home-post-description">{{ post_description | escape }}</p>
           </article>
         {% endfor %}
       </div>

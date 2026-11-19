@@ -2091,7 +2091,7 @@ a:hover {
   left: 50%;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   width: min(640px, 76%);
   height: 320px;
   padding: clamp(1.25rem, 3vw, 2rem);
@@ -2155,7 +2155,7 @@ a:hover {
 }
 
 .home-post-slide .card-title {
-  margin: 0 0 0.75rem;
+  margin: 0 0 0.25rem;
   font-size: clamp(1.2rem, 2vw, 1.65rem);
   line-height: 1.35;
   letter-spacing: 0.01em;
@@ -2167,7 +2167,7 @@ a:hover {
 }
 
 .home-post-slide .card-meta {
-  margin-bottom: 1.25rem;
+  margin-bottom: 0.75rem;
 }
 
 .home-post-description {
@@ -3772,7 +3772,9 @@ a:hover {
 }
 
 .labs-listing {
+  width: min(1200px, calc(100% - 3rem));
   min-width: 0;
+  margin: 0 auto;
 }
 
 .labs-count {
@@ -4000,6 +4002,10 @@ a:hover {
 }
 
 @media (max-width: 680px) {
+  .labs-listing {
+    width: 100%;
+  }
+
   .labs-table-scroll {
     overflow: visible;
     border: 0;
