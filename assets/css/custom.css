@@ -2093,7 +2093,8 @@ a:hover {
   flex-direction: column;
   justify-content: flex-start;
   width: min(640px, 76%);
-  height: 320px;
+  height: auto;
+  min-height: 220px;
   padding: clamp(1.25rem, 3vw, 2rem);
   overflow-wrap: anywhere;
   border: 1px solid var(--border-color);
@@ -3671,7 +3672,7 @@ a:hover {
 
   .home-post-slide {
     width: calc(100% - 2.5rem);
-    height: 340px;
+    min-height: 220px;
     padding: 1.25rem;
   }
 
@@ -3712,7 +3713,7 @@ a:hover {
 
 @media (max-width: 374px) {
   .home-post-slide {
-    height: 360px;
+    min-height: 220px;
     padding: 1rem;
   }
 
@@ -3772,9 +3773,13 @@ a:hover {
 }
 
 .labs-listing {
-  width: min(1200px, calc(100% - 3rem));
+  position: relative;
+  left: 50%;
+  width: calc(100vw - 4rem);
+  max-width: none;
   min-width: 0;
-  margin: 0 auto;
+  margin: 0;
+  transform: translateX(-50%);
 }
 
 .labs-count {
@@ -4003,7 +4008,9 @@ a:hover {
 
 @media (max-width: 680px) {
   .labs-listing {
+    left: auto;
     width: 100%;
+    transform: none;
   }
 
   .labs-table-scroll {
