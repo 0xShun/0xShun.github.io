@@ -15,10 +15,9 @@ layout: default
       <pre class="typing-code"><code id="typingCode"></code></pre>
     </div>
     <div class="mobile-hero">
-      <div class="mobile-terminal">
-        <div class="mobile-terminal-prompt">&gt; whoami</div>
-        <h1>Shun</h1>
-        <p>Security researcher &amp; developer</p>
+      <div class="mobile-profile">
+        <img src="{{ '/assets/img/LinkedinPFP.jpeg' | relative_url }}" alt="Shun" class="mobile-profile-image" loading="eager">
+        <h1 class="mobile-profile-name">Shun</h1>
       </div>
       <div class="mobile-hero-actions">
         <a class="accent-bg" href="{{ '/posts/' | relative_url }}">View writeups</a>
@@ -29,59 +28,59 @@ layout: default
 </div>
 
 <!-- Recent Posts -->
-<section>
-  <h2 class="home-section-title">
-    Latest Posts
-  </h2>
-  
-  <div class="home-posts-grid">
-    {% assign posts = site.posts | limit: 6 %}
-    {% for post in posts %}
-      <article class="card" style="height: 100%; display: flex; flex-direction: column;">
-        <h3 class="card-title" style="font-size: 1.35rem; margin-bottom: 0.75rem;">
-          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        </h3>
-        
-        <div class="card-meta" style="margin-bottom: 0.75rem; flex-wrap: wrap; gap: 0.75rem;">
-          <span class="card-meta-item">
-            {{ post.date | date: "%b %d, %Y" }}
-          </span>
-          
-          {% if post.categories %}
-            <span class="card-meta-item">
-              {% for category in post.categories limit:1 %}
-                <a href="{{ site.baseurl }}/categories/{{ category | slugify }}" class="category">{{ category }}</a>
-              {% endfor %}
-              {% assign cat_count = post.categories | size %}
-              {% if cat_count > 1 %}
-                <span style="color: var(--text-secondary);">+{{ cat_count | minus: 1 }}</span>
-              {% endif %}
-            </span>
-          {% endif %}
-        </div>
-        
-        {% if post.tags %}
-          <div class="card-tags-top" style="margin-bottom: 0.75rem;">
-            {% assign tag_count = post.tags | size %}
-            {% for tag in post.tags limit:2 %}
-              <a href="{{ site.baseurl }}/tags/{{ tag | slugify }}" class="tag">{{ tag }}</a>
-            {% endfor %}
-            {% if tag_count > 2 %}
-              <span class="tag tag-more">+{{ tag_count | minus: 2 }}</span>
+<section class="home-latest-posts" aria-labelledby="latest-posts-title">
+  <h2 id="latest-posts-title" class="home-section-title">Latest Posts</h2>
+
+  {% assign posts = site.posts %}
+  <div class="home-post-carousel" data-home-carousel>
+    <div class="home-post-carousel-stage" data-carousel-stage role="region" aria-label="Latest posts carousel" aria-roledescription="carousel" tabindex="0">
+      <div id="latest-posts-slides" class="home-post-carousel-track">
+        {% for post in posts %}
+          <article
+            class="home-post-slide{% if forloop.first %} is-active{% else %} is-hidden{% endif %}"
+            data-carousel-slide
+            aria-roledescription="slide"
+            aria-label="Slide {{ forloop.index }} of {{ posts.size }}"
+            aria-hidden="{% if forloop.first %}false{% else %}true{% endif %}"
+            {% unless forloop.first %}inert{% endunless %}>
+            <h3 class="card-title">
+              <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+            </h3>
+
+            <div class="card-meta">
+              <time class="card-meta-item" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
+            </div>
+
+            {% assign post_description = post.summary | strip %}
+            {% if post_description == empty %}
+              {% assign post_description = post.excerpt | strip_html | strip %}
             {% endif %}
-          </div>
-        {% endif %}
-        
-        {% assign custom_summary = post.summary | strip %}
-        {% if custom_summary != empty or post.excerpt %}
-          <div class="card-excerpt" style="flex: 1;">
-            {% include post-summary.html post=post words=20 %}
-          </div>
-        {% endif %}
-      </article>
-    {% endfor %}
+            {% if post_description == empty %}
+              {% assign post_description = "No description available." %}
+            {% endif %}
+
+            <p class="home-post-description">{{ post_description | truncatewords: 8 | escape }}</p>
+          </article>
+        {% endfor %}
+      </div>
+    </div>
+    <div class="home-carousel-controls">
+      <button class="home-carousel-control home-carousel-previous" type="button" data-carousel-previous aria-label="Previous post" aria-controls="latest-posts-slides">
+        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 12H5"></path>
+          <path d="m12 19-7-7 7-7"></path>
+        </svg>
+      </button>
+      <button class="home-carousel-control home-carousel-next" type="button" data-carousel-next aria-label="Next post" aria-controls="latest-posts-slides">
+        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14"></path>
+          <path d="m12 5 7 7-7 7"></path>
+        </svg>
+      </button>
+    </div>
+    <p class="home-carousel-status visually-hidden" aria-live="polite" aria-atomic="true"></p>
   </div>
-  
+
   <div style="text-align: center; margin-top: 3rem;">
     <a href="{{ '/posts' | relative_url }}" class="accent-bg" style="display: inline-block; padding: 1rem 2rem; text-decoration: none; border-radius: 5px; font-weight: bold; transition: all 0.3s ease;">
       View All Posts →

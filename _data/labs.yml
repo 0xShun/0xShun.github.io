@@ -1,0 +1,329 @@
+# Add or edit entries here. Area is a list so each value renders as its own tag.
+# Area and platform labels are free-form; completed dates use YYYY-MM-DD.
+# Add an optional description field to show details in the Labs page dialog.
+---
+labs:
+- title: The Crime Lab
+  area:
+  - Android
+  platform: Cyberdefenders.org
+  url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Shun/the-crime/
+  completed: '2026-11-20'
+- title: Missing Person
+  area:
+  - OSINT
+  platform: Tryhackme
+  url: https://tryhackme.com/room/missingperson?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-11-19&sharerId=60a49ef89e2e920042fa9256
+  completed: '2026-11-19'
+- title: BFT
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/633
+  completed: '2026-11-19'
+- title: Bumble Bee
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/554
+  completed: '2026-11-11'
+- title: SSHole
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1947
+  completed: '2026-11-08'
+- title: Crownjewel 2
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/750
+  completed: '2026-11-07'
+- title: Phantom Check
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/935
+  completed: '2026-11-06'
+- title: Campfire 2
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/736
+  completed: '2026-11-06'
+- title: Unit42
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/632
+  completed: '2026-11-05'
+- title: Browser Extension
+  area:
+  - Malware
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1860
+  completed: '2026-11-05'
+- title: Batch Download
+  area:
+  - Malware
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1809
+  completed: '2026-11-04'
+- title: Powershell Keylogger
+  area:
+  - Malware
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1833
+  completed: '2026-11-04'
+- title: PDF_Analysis
+  area:
+  - Malware
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1893
+  completed: '2026-10-31'
+- title: LearnSigma
+  area:
+  - Detection Engineering
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1767
+  completed: '2026-10-31'
+- title: Noxious
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/747
+  completed: '2026-10-31'
+- title: CrownJewel-1
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/751
+  completed: '2026-10-25'
+- title: PCAP Analysis
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1890
+  completed: '2026-10-24'
+- title: Silent Breach Lab
+  area:
+  - DFIR
+  platform: Cyberdefenders.org
+  url: https://cyberdefenders.org/blueteam-ctf-challenges/silent-breach/
+  completed: '2026-10-23'
+- title: Shellshock
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1863
+  completed: '2026-10-23'
+- title: Remote Access
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1728
+  completed: '2026-10-23'
+- title: Wordpress Web Forensics
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1842
+  completed: '2026-10-22'
+- title: Unpacking the nest
+  area:
+  - Malware
+  platform: Malops.io
+  url: https://malops.io/chain-challenges/operation-silent-serpent
+  completed: '2026-10-21'
+- title: Remote Staging
+  area:
+  - Malware
+  platform: Malops.io
+  url: https://malops.io/chain-challenges/operation-silent-serpent
+  completed: '2026-10-20'
+- title: The Lure
+  area:
+  - Malware
+  platform: Malops.io
+  url: https://malops.io/chain-challenges/operation-silent-serpent
+  completed: '2026-10-20'
+- title: PowerShell_Script
+  area:
+  - Malware
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1896
+  completed: '2026-10-17'
+- title: team_PCP
+  area:
+  - Malware
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1686
+  completed: '2026-10-08'
+- title: malicious_autoIT
+  area:
+  - Malware
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1824
+  completed: '2026-10-08'
+- title: vaccine
+  area:
+  - Linux PrivEsc
+  - Offensive Security
+  - Web Security
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/machine/3351819/289
+  completed: '2026-10-08'
+- title: Responder
+  area:
+  - Offensive Security
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/machine/3351819/461
+  completed: '2026-10-08'
+- title: three
+  area:
+  - Cloud Security
+  - Web Security
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/machine/3351819/489
+  completed: '2026-10-08'
+- title: crocodile
+  area:
+  - Web Security
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/machine/3351819/404
+  completed: '2026-10-07'
+- title: sequel
+  area:
+  - Offensive Security
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/machine/3351819/403
+  completed: '2026-10-07'
+- title: Appointment
+  area:
+  - Web Security
+  platform: HackTheBox
+  url: https://app.hackthebox.com/machines/Appointment
+  completed: '2026-10-07'
+- title: Redeemer
+  area:
+  - Offensive Security
+  platform: HackTheBox
+  url: https://app.hackthebox.com/machines/Redeemer
+  completed: '2026-10-07'
+- title: BRabbit Lab
+  area:
+  - Threat Intel
+  platform: Cyberdefenders.org
+  url: https://cyberdefenders.org/blueteam-ctf-challenges/brabbit/
+  completed: '2026-10-04'
+- title: Reaper
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/749
+  completed: '2026-10-03'
+- title: PhishStrike
+  area:
+  - DFIR
+  - Malware
+  platform: Cyberdefenders.org
+  url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Shun/phishstrike/
+  completed: '2026-10-03'
+- title: Red Line Lab
+  area:
+  - DFIR
+  - Memory Analysis
+  platform: Cyberdefenders.org
+  url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Shun/redline/
+  completed: '2026-10-02'
+- title: Ramnit
+  area:
+  - DFIR
+  - Memory Analysis
+  platform: Cyberdefenders.org
+  url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Shun/ramnit/
+  completed: '2026-10-02'
+- title: XLM Rat
+  area:
+  - DFIR
+  - Malware
+  platform: Cyberdefenders.org
+  url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Shun/xlmrat/
+  completed: '2026-10-01'
+- title: Nexus
+  area:
+  - Offensive Security
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/machine/3351819/948
+  completed: '2026-10-01'
+- title: Danabot
+  area:
+  - DFIR
+  platform: Cyberdefenders.org
+  url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/5hun/danabot/
+  completed: '2026-09-30'
+- title: Behind the Scenes
+  area:
+  - Reverse Engineering
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/challenge/3351819/301
+  completed: '2026-09-25'
+- title: Phantom Ring
+  area: []
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1296
+  completed: '2026-09-25'
+- title: FishyHTTP
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/challenge/3351819/644
+  completed: '2026-09-16'
+- title: Dancing
+  area:
+  - Offensive Security
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/machine/3351819/395
+  completed: '2026-09-15'
+- title: Fawn
+  area:
+  - Offensive Security
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/machine/3351819/393
+  completed: '2026-09-15'
+- title: Campfire-1
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/737
+  completed: '2026-09-14'
+- title: CAP
+  area:
+  - Linux PrivEsc
+  - Web Security
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/machine/3351819/351
+  completed: '2026-09-13'
+- title: Just a VPN Login
+  area:
+  - Threat Intel
+  platform: Tryhackme
+  url: https://tryhackme.com/room/justavpnlogin
+  completed: '2026-09-12'
+- title: TaskForce
+  area: []
+  platform: ''
+  url: ''
+  completed: ''
+- title: Kernel Sheild
+  area:
+  - Malware
+  platform: Malops.io
+  url: https://malops.io/challenges/kernel-shield
+  completed: ''
+- title: SmartyPants
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: ''
+  completed: ''
