@@ -12,15 +12,14 @@
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   // The code to type out (matches the image)
-  const codeText = `class Researcher:
+  const codeText = `class AboutMe:
     def __init__(self):
-        self.nickname = "Shうn"
-        self.research_group = "Excelr8 Labs"
-        self.roles = [
-            "Data Analyst",
-            "Data Engineer",
-            "Security Researcher",
-            "Software Engineer"
+        self.nickname = "Shun"
+        self.interests = [
+            "Malware Analysis",
+            "DFIR",
+            "Cyber Threat Intelligence",
+            "Software Engineering",
         ]`;
 
   // Natural human typing speed with variations
