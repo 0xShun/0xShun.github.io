@@ -3,6 +3,12 @@
 # Add an optional description field to show details in the Labs page dialog.
 ---
 labs:
+- title: RouteCause
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1932
+  completed: '2026-11-27'
 - title: Assistant
   area:
   - DFIR
