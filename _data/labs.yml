@@ -3,6 +3,12 @@
 # Add an optional description field to show details in the Labs page dialog.
 ---
 labs:
+- title: Assistant
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1954
+  completed: '2026-11-21'
 - title: The Crime Lab
   area:
   - Android
