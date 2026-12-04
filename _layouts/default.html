@@ -48,19 +48,15 @@
       <span class="hamburger-line"></span>
     </button>
 
-    <!-- Theme Toggle (Blue Team vs Red Team) -->
+    <!-- Light and dark mode toggle -->
     <div class="navbar-left">
-      <button id="themeToggle" class="theme-toggle-btn blue-active" aria-label="Toggle Blue Team / Red Team">
-        <!-- Blue Shield Icon -->
-        <svg id="shieldIcon" class="theme-icon shield-icon active" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+      <button id="themeToggle" class="theme-toggle-btn" type="button" aria-label="Toggle light and dark mode" aria-pressed="false" title="Switch to light mode">
+        <svg id="moonIcon" class="theme-icon moon-icon active" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.463.402.807a6.5 6.5 0 0 0 8.268 8.268c.344-.215.829-.003.803.397z"></path>
         </svg>
-        <!-- Red Sword Icon -->
-        <svg id="swordIcon" class="theme-icon sword-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"></polyline>
-          <line x1="13" y1="19" x2="19" y2="13"></line>
-          <line x1="16" y1="16" x2="20" y2="20"></line>
-          <line x1="19" y1="21" x2="21" y2="19"></line>
+        <svg id="sunIcon" class="theme-icon sun-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
         </svg>
       </button>
     </div>

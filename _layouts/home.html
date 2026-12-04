@@ -81,9 +81,16 @@ layout: default
     <p class="home-carousel-status visually-hidden" aria-live="polite" aria-atomic="true"></p>
   </div>
 
-  <div style="text-align: center; margin-top: 3rem;">
-    <a href="{{ '/posts' | relative_url }}" class="accent-bg" style="display: inline-block; padding: 1rem 2rem; text-decoration: none; border-radius: 5px; font-weight: bold; transition: all 0.3s ease;">
-      View All Posts →
+  <div class="home-view-all-posts-wrap">
+    <a href="{{ '/posts' | relative_url }}" class="home-view-all-posts">
+      <svg class="home-view-all-posts-sparkle" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3l1.55 5.45L19 10l-5.45 1.55L12 17l-1.55-5.45L5 10l5.45-1.55L12 3z"></path>
+        <path d="M19 14l.8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8L19 14z"></path>
+      </svg>
+      <span>View All Posts</span>
+      <svg class="home-view-all-posts-arrow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m9 18 6-6-6-6"></path>
+      </svg>
     </a>
   </div>
 </section>
@@ -95,7 +102,7 @@ layout: default
     <!-- Projects -->
     <div class="card">
       <h3 class="card-title" style="color: var(--accent-primary);">
-        🚀 Projects
+        Projects
       </h3>
       <p class="card-excerpt">
         Explore my cybersecurity, IoT, and data science projects. From malware analysis to network security implementations.

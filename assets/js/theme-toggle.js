@@ -1,109 +1,64 @@
-// Blue Team vs Red Team Theme Toggle
 (function() {
-  const THEME_KEY = 'cyber-theme';
-  const BLUE_TEAM = 'blue';
-  const RED_TEAM = 'red';
+  const THEME_KEY = 'site-theme';
+  const DARK_THEME = 'dark';
+  const LIGHT_THEME = 'light';
+  let currentTheme = localStorage.getItem(THEME_KEY) === LIGHT_THEME ? LIGHT_THEME : DARK_THEME;
 
-  // Get saved theme or default to blue team
-  let currentTheme = localStorage.getItem(THEME_KEY) || BLUE_TEAM;
-
-  // Initialize theme on page load
-  function initTheme() {
-    applyTheme(currentTheme);
-    updateToggleButton();
+  function applyTheme() {
+    document.documentElement.dataset.theme = currentTheme;
+    document.documentElement.style.colorScheme = currentTheme;
   }
 
-  // Apply theme by setting CSS variables
-  function applyTheme(theme) {
-    const root = document.documentElement;
-    
-    if (theme === RED_TEAM) {
-      // Red Team Theme
-      root.style.setProperty('--accent-primary', '#ef4545');
-      root.style.setProperty('--accent-hover', '#ff5a5a');
-      root.style.setProperty('--border-accent', '#ef4545');
-      root.style.setProperty('--shadow', 'rgba(239, 69, 69, 0.3)');
-      root.style.setProperty('--accent-glow', 'rgba(239, 69, 69, 0.5)');
-      root.style.setProperty('--accent-bg', 'rgba(239, 69, 69, 0.1)');
-      document.body.classList.add('red-team');
-      document.body.classList.remove('blue-team');
-    } else {
-      // Blue Team Theme (Default)
-      root.style.setProperty('--accent-primary', '#297fff');
-      root.style.setProperty('--accent-hover', '#60a0ff');
-      root.style.setProperty('--border-accent', '#297fff');
-      root.style.setProperty('--shadow', 'rgba(41, 127, 255, 0.3)');
-      root.style.setProperty('--accent-glow', 'rgba(41, 127, 255, 0.5)');
-      root.style.setProperty('--accent-bg', 'rgba(41, 127, 255, 0.1)');
-      document.body.classList.add('blue-team');
-      document.body.classList.remove('red-team');
-    }
-  }
-
-  // Update the toggle button appearance
   function updateToggleButton() {
-    const toggleBtn = document.getElementById('themeToggle');
-    const shieldIcon = document.getElementById('shieldIcon');
-    const swordIcon = document.getElementById('swordIcon');
-    
-    if (!toggleBtn || !shieldIcon || !swordIcon) return;
+    const toggleButton = document.getElementById('themeToggle');
+    const sunIcon = document.getElementById('sunIcon');
+    const moonIcon = document.getElementById('moonIcon');
 
-    if (currentTheme === RED_TEAM) {
-      // Show bright red sword, dim blue shield
-      swordIcon.classList.add('active');
-      shieldIcon.classList.remove('active');
-      toggleBtn.classList.add('red-active');
-      toggleBtn.classList.remove('blue-active');
-    } else {
-      // Show bright blue shield, dim red sword
-      shieldIcon.classList.add('active');
-      swordIcon.classList.remove('active');
-      toggleBtn.classList.add('blue-active');
-      toggleBtn.classList.remove('red-active');
+    if (!toggleButton || !sunIcon || !moonIcon) {
+      throw new Error('The light and dark mode toggle is missing required elements.');
     }
+
+    const isLightMode = currentTheme === LIGHT_THEME;
+    sunIcon.classList.toggle('active', isLightMode);
+    moonIcon.classList.toggle('active', !isLightMode);
+    toggleButton.setAttribute('aria-pressed', String(isLightMode));
+    toggleButton.title = `Switch to ${isLightMode ? DARK_THEME : LIGHT_THEME} mode`;
   }
 
-  // Toggle between themes
-  function toggleTheme() {
-    currentTheme = currentTheme === BLUE_TEAM ? RED_TEAM : BLUE_TEAM;
+  function setTheme(theme) {
+    if (theme !== DARK_THEME && theme !== LIGHT_THEME) {
+      throw new Error(`Unsupported color scheme: ${theme}`);
+    }
+
+    currentTheme = theme;
     localStorage.setItem(THEME_KEY, currentTheme);
-    applyTheme(currentTheme);
+    applyTheme();
     updateToggleButton();
-    
-    // Add animation effect
-    const toggleBtn = document.getElementById('themeToggle');
-    if (toggleBtn) {
-      toggleBtn.classList.add('switching');
-      setTimeout(() => toggleBtn.classList.remove('switching'), 300);
-    }
   }
 
-  // Initialize when DOM is ready
+  function toggleTheme() {
+    setTheme(currentTheme === DARK_THEME ? LIGHT_THEME : DARK_THEME);
+
+    const toggleButton = document.getElementById('themeToggle');
+    toggleButton.classList.add('switching');
+    setTimeout(() => toggleButton.classList.remove('switching'), 300);
+  }
+
+  function initTheme() {
+    applyTheme();
+    updateToggleButton();
+    document.getElementById('themeToggle').addEventListener('click', toggleTheme);
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initTheme);
+    document.addEventListener('DOMContentLoaded', initTheme, { once: true });
   } else {
     initTheme();
   }
 
-  // Attach toggle function to button when ready
-  document.addEventListener('DOMContentLoaded', function() {
-    const toggleBtn = document.getElementById('themeToggle');
-    if (toggleBtn) {
-      toggleBtn.addEventListener('click', toggleTheme);
-    }
-  });
-
-  // Export for use in other scripts if needed
   window.cyberTheme = {
     toggle: toggleTheme,
     getCurrent: () => currentTheme,
-    set: (theme) => {
-      if (theme === BLUE_TEAM || theme === RED_TEAM) {
-        currentTheme = theme;
-        localStorage.setItem(THEME_KEY, currentTheme);
-        applyTheme(currentTheme);
-        updateToggleButton();
-      }
-    }
+    set: setTheme
   };
 })();
