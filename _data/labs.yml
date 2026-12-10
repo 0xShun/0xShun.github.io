@@ -1,213 +1,183 @@
 # Add or edit entries here. Area is a list so each value renders as its own tag.
 # Area and platform labels are free-form; completed dates use YYYY-MM-DD.
-# Add a short description to show details on the Labs page.
+# Add an optional description field to show details in the Labs page dialog.
 ---
 labs:
 - title: RouteCause
-  descriptions: Trace a suspicious routing change through host and network evidence to determine the cause of the incident.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1932
   completed: '2026-11-27'
 - title: Assistant
-  descriptions: Review digital artifacts from an incident involving the Assistant host and reconstruct the suspicious activity.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1954
   completed: '2026-11-21'
 - title: The Crime Lab
-  descriptions: Use Android device artifacts to reconstruct a victim's finances, movements, and communications.
   area:
   - Android
   platform: Cyberdefenders.org
   url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Shun/the-crime/
   completed: '2026-11-20'
 - title: Missing Person
-  descriptions: Use open-source clues from a missing person's online footprint to investigate their movements and possible location.
   area:
   - OSINT
   platform: Tryhackme
   url: https://tryhackme.com/room/missingperson?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-11-19&sharerId=60a49ef89e2e920042fa9256
   completed: '2026-11-19'
 - title: BFT
-  descriptions: Analyze Windows Master File Table records and build a timeline to trace an archive and the activity around it.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/633
   completed: '2026-11-19'
 - title: Bumble Bee
-  descriptions: Investigate a Bumblebee malware incident by correlating endpoint artifacts to reconstruct its execution and communications.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/554
   completed: '2026-11-11'
 - title: SSHole
-  descriptions: Examine SSH and jump-host evidence to trace a compromise and the activity that followed.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1947
   completed: '2026-11-08'
 - title: Crownjewel 2
-  descriptions: Correlate Windows authentication logs and domain-controller artifacts to reconstruct an intrusion.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/750
   completed: '2026-11-07'
 - title: Phantom Check
-  descriptions: Analyze PowerShell and Windows event logs to identify anti-virtualization checks and reconstruct activity on the affected host.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/935
   completed: '2026-11-06'
 - title: Campfire 2
-  descriptions: Analyze Windows event and authentication artifacts to reconstruct suspicious account activity.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/736
   completed: '2026-11-06'
 - title: Unit42
-  descriptions: Use Sysmon and Windows event logs to investigate masquerading malware associated with an UltraVNC campaign.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/632
   completed: '2026-11-05'
 - title: Browser Extension
-  descriptions: Inspect a browser extension and related host evidence to identify malicious behavior and its impact.
   area:
   - Malware
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1860
   completed: '2026-11-05'
 - title: Batch Download
-  descriptions: Analyze a suspicious batch-driven download and its host artifacts to determine what was delivered and executed.
   area:
   - Malware
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1809
   completed: '2026-11-04'
 - title: Powershell Keylogger
-  descriptions: Examine a PowerShell-based keylogger and its artifacts to understand its behavior and identify indicators.
   area:
   - Malware
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1833
   completed: '2026-11-04'
 - title: PDF_Analysis
-  descriptions: Inspect a suspicious PDF and its embedded content to determine how it was used to deliver malicious activity.
   area:
   - Malware
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1893
   completed: '2026-10-31'
 - title: LearnSigma
-  descriptions: Practice translating observed attacker behavior into Sigma detection rules for security event data.
   area:
   - Detection Engineering
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1767
   completed: '2026-10-31'
 - title: Noxious
-  descriptions: Analyze network traffic for LLMNR poisoning and NTLM credential exposure during an attempted Active Directory compromise.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/747
   completed: '2026-10-31'
 - title: CrownJewel-1
-  descriptions: Correlate Windows event logs and filesystem records to investigate a domain-controller compromise and evidence of shadow-copy deletion.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/751
   completed: '2026-10-25'
 - title: PCAP Analysis
-  descriptions: Examine a packet capture to reconstruct suspicious communications and extract useful indicators of compromise.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1890
   completed: '2026-10-24'
 - title: Silent Breach Lab
-  descriptions: Analyze a forensic image for communication artifacts, malware behavior, and encrypted files related to an intrusion.
   area:
   - DFIR
   platform: Cyberdefenders.org
   url: https://cyberdefenders.org/blueteam-ctf-challenges/silent-breach/
   completed: '2026-10-23'
 - title: Shellshock
-  descriptions: Examine web and system logs to identify Shellshock exploitation attempts and determine their impact.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1863
   completed: '2026-10-23'
 - title: Remote Access
-  descriptions: Analyze endpoint and network artifacts to determine how unauthorized remote access was established and used.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1728
   completed: '2026-10-23'
 - title: Wordpress Web Forensics
-  descriptions: Inspect WordPress artifacts, server logs, and file changes to reconstruct a web compromise.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1842
   completed: '2026-10-22'
 - title: Unpacking the nest
-  descriptions: Analyze a staged payload from the Silent Serpent campaign and unpack its components to understand the malware chain.
   area:
   - Malware
   platform: Malops.io
   url: https://malops.io/chain-challenges/operation-silent-serpent
   completed: '2026-10-21'
 - title: Remote Staging
-  descriptions: Trace the Silent Serpent campaign's remote staging activity and determine how the next payload is delivered.
   area:
   - Malware
   platform: Malops.io
   url: https://malops.io/chain-challenges/operation-silent-serpent
   completed: '2026-10-20'
 - title: The Lure
-  descriptions: Examine the initial lure in the Silent Serpent campaign and identify how it draws a target into the malware chain.
   area:
   - Malware
   platform: Malops.io
   url: https://malops.io/chain-challenges/operation-silent-serpent
   completed: '2026-10-20'
 - title: PowerShell_Script
-  descriptions: Analyze a suspicious PowerShell script to uncover its behavior and the activity it attempts to hide.
   area:
   - Malware
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1896
   completed: '2026-10-17'
 - title: team_PCP
-  descriptions: Review malware-related artifacts and Windows telemetry to reconstruct an intrusion and identify the activity involved.
   area:
   - Malware
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1686
   completed: '2026-10-08'
 - title: malicious_autoIT
-  descriptions: Analyze a malicious AutoIt script and related artifacts to understand its execution and purpose.
   area:
   - Malware
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1824
   completed: '2026-10-08'
 - title: vaccine
-  descriptions: Enumerate a Linux web host, investigate its vulnerable application, and follow the evidence to elevated access.
   area:
   - Linux PrivEsc
   - Offensive Security
@@ -216,14 +186,12 @@ labs:
   url: https://labs.hackthebox.com/achievement/machine/3351819/289
   completed: '2026-10-08'
 - title: Responder
-  descriptions: Investigate exposed web and SMB services on a Windows target and follow authentication evidence to access.
   area:
   - Offensive Security
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/machine/3351819/461
   completed: '2026-10-08'
 - title: three
-  descriptions: Explore a web host and its cloud-storage configuration to identify exposed data in an S3 bucket.
   area:
   - Cloud Security
   - Web Security
@@ -231,49 +199,42 @@ labs:
   url: https://labs.hackthebox.com/achievement/machine/3351819/489
   completed: '2026-10-08'
 - title: crocodile
-  descriptions: Investigate FTP and web services on a Linux target to uncover exposed credentials and the path to its flag.
   area:
   - Web Security
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/machine/3351819/404
   completed: '2026-10-07'
 - title: sequel
-  descriptions: Practice enumerating a MySQL service and inspecting database contents on a Linux target.
   area:
   - Offensive Security
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/machine/3351819/403
   completed: '2026-10-07'
 - title: Appointment
-  descriptions: Assess a web login form and identify the authentication weakness that exposes the target's flag.
   area:
   - Web Security
   platform: HackTheBox
   url: https://app.hackthebox.com/machines/Appointment
   completed: '2026-10-07'
 - title: Redeemer
-  descriptions: Explore an exposed Redis service and inspect the data stored on the target.
   area:
   - Offensive Security
   platform: HackTheBox
   url: https://app.hackthebox.com/machines/Redeemer
   completed: '2026-10-07'
 - title: BRabbit Lab
-  descriptions: Reconstruct a Bad Rabbit ransomware attack by examining its phishing, persistence, and impact evidence.
   area:
   - Threat Intel
   platform: Cyberdefenders.org
   url: https://cyberdefenders.org/blueteam-ctf-challenges/brabbit/
   completed: '2026-10-04'
 - title: Reaper
-  descriptions: Correlate network and endpoint artifacts to reconstruct an intrusion timeline and identify the actions taken.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/749
   completed: '2026-10-03'
 - title: PhishStrike
-  descriptions: Analyze email headers and threat-intelligence evidence to identify phishing indicators, malware persistence, and command-and-control activity.
   area:
   - DFIR
   - Malware
@@ -281,7 +242,6 @@ labs:
   url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Shun/phishstrike/
   completed: '2026-10-03'
 - title: Red Line Lab
-  descriptions: Use memory forensics to identify suspicious processes, network indicators, and command-and-control infrastructure.
   area:
   - DFIR
   - Memory Analysis
@@ -289,7 +249,6 @@ labs:
   url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Shun/redline/
   completed: '2026-10-02'
 - title: Ramnit
-  descriptions: Analyze a memory dump to identify a malicious process, extract network indicators, and correlate the findings with threat intelligence.
   area:
   - DFIR
   - Memory Analysis
@@ -297,7 +256,6 @@ labs:
   url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Shun/ramnit/
   completed: '2026-10-02'
 - title: XLM Rat
-  descriptions: Analyze network traffic to investigate malware delivery, deobfuscate scripts, and map the observed techniques.
   area:
   - DFIR
   - Malware
@@ -305,62 +263,53 @@ labs:
   url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Shun/xlmrat/
   completed: '2026-10-01'
 - title: Nexus
-  descriptions: Work through a Linux target by enumerating exposed services, tracing an access path, and investigating privilege boundaries.
   area:
   - Offensive Security
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/machine/3351819/948
   completed: '2026-10-01'
 - title: Danabot
-  descriptions: Analyze network traffic to trace DanaBot delivery, inspect malicious JavaScript, and extract indicators of compromise.
   area:
   - DFIR
   platform: Cyberdefenders.org
   url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/5hun/danabot/
   completed: '2026-09-30'
 - title: Behind the Scenes
-  descriptions: Reverse-engineer a binary challenge by examining its verification logic and recovering the expected flag.
   area:
   - Reverse Engineering
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/challenge/3351819/301
   completed: '2026-09-25'
 - title: Phantom Ring
-  descriptions: Review digital-forensic artifacts from a suspicious incident to build a timeline and identify relevant indicators.
   area: []
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/1296
   completed: '2026-09-25'
 - title: FishyHTTP
-  descriptions: Analyze HTTP traffic in a packet capture to identify suspicious requests and reconstruct the web activity.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/challenge/3351819/644
   completed: '2026-09-16'
 - title: Dancing
-  descriptions: Explore SMB shares on a Windows host and locate the exposed information needed to complete the machine.
   area:
   - Offensive Security
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/machine/3351819/395
   completed: '2026-09-15'
 - title: Fawn
-  descriptions: Practice FTP service discovery and anonymous access to retrieve the lab's evidence.
   area:
   - Offensive Security
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/machine/3351819/393
   completed: '2026-09-15'
 - title: Campfire-1
-  descriptions: Examine Windows authentication and event-log artifacts to reconstruct suspicious account activity during an incident.
   area:
   - DFIR
   platform: HackTheBox
   url: https://labs.hackthebox.com/achievement/sherlock/3351819/737
   completed: '2026-09-14'
 - title: CAP
-  descriptions: Investigate a Linux monitoring host, follow its packet-capture workflow, and trace the path to elevated access.
   area:
   - Linux PrivEsc
   - Web Security
@@ -368,27 +317,23 @@ labs:
   url: https://labs.hackthebox.com/achievement/machine/3351819/351
   completed: '2026-09-13'
 - title: Just a VPN Login
-  descriptions: Investigate an anomalous VPN login by correlating sign-in details, user context, and threat-intelligence clues.
   area:
   - Threat Intel
   platform: Tryhackme
   url: https://tryhackme.com/room/justavpnlogin
   completed: '2026-09-12'
 - title: TaskForce
-  descriptions: This challenge record is incomplete, with no platform, link, or scenario details currently available.
   area: []
   platform: ''
   url: ''
   completed: ''
 - title: Kernel Sheild
-  descriptions: Reverse-engineer a Windows kernel driver to understand its exposed control interface and assess its behavior.
   area:
   - Malware
   platform: Malops.io
   url: https://malops.io/challenges/kernel-shield
   completed: ''
 - title: SmartyPants
-  descriptions: Review digital-forensic artifacts to reconstruct suspicious activity and identify indicators relevant to the incident.
   area:
   - DFIR
   platform: HackTheBox

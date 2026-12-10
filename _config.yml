@@ -1,43 +1,49 @@
 # The Site Configuration
 
 # Import the theme
-theme: jekyll-theme-chirpy
+# theme: jekyll-theme-chirpy  # Disabled to use custom layouts
 
 # The language of the webpage › http://www.lingoes.net/en/translator/langcode.htm
 # If it has the same name as one of the files in folder `_data/locales`, the layout language will also be changed,
 # otherwise, the layout language will use the default value of 'en'.
 lang: en
 
-# Change to your timezone › https://zones.arilyn.cc
+# Change to your timezone › https://kevinnovak.github.io/Time-Zone-Picker
 timezone: Asia/Manila
 
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Shawn Michael Sudaria | Shun # the main title
+title: Shawn Michael Sudaria | Shun
 
-tagline: Cybersecurity research, DFIR, malware analysis, and threat intelligence
+tagline: My publications on Cybersecurity, IoT, Data Science, and IT research # it will display as the sub-title
 
 description: >- # used by seo meta and the atom feed
   Shawn Michael Sudaria, also known as Shun, shares cybersecurity research and writeups on digital forensics and incident response, malware analysis, threat intelligence, reverse engineering, IoT, and data analytics.
 
 # Fill in the protocol & hostname for your site.
-# E.g. 'https://username.github.io', note that it does not end with a '/'.
+# e.g. 'https://username.github.io', note that it does not end with a '/'.
 url: "https://0xShun.github.io"
 
 github:
-  username: 0xShun
+  username: 0xShun # change to your github username
 
 twitter:
-  username: shun_m1cx
+  username: shun_m1cx # change to your twitter username
 
 social:
+  # Change to your full name.
+  # It will be displayed as the default author of the posts and the copyright owner in the Footer
   name: Shawn Michael Sudaria
-  email: shawnmichaelsudaria@proton.me
+  email: shawnmichaelsudaria@proton.me # change to your email address
   links:
-    - https://twitter.com/shun_m1cx
-    - https://github.com/0xShun
-    - https://www.linkedin.com/in/shawn-sudaria/
+    # The first element serves as the copyright owner's link
+    - https://twitter.com/shun_m1cx # change to your twitter homepage
+    - https://github.com/0xShun # change to your github homepage
+    # Uncomment below to add more social links
+    - https://www.facebook.com/Sudaria.Shawn
+    - https://www.instagram.com/_shun.io/
+    - https://www.linkedin.com/in/shawn-michael-sudaria-397a33319/
 
 # Site Verification Settings
 webmaster_verifications:
@@ -65,10 +71,8 @@ analytics:
     domain: # fill in your Matomo domain
   cloudflare:
     id: # fill in your Cloudflare Web Analytics token
-  fathom:
-    id: # fill in your Fathom Site ID
 
-# Page views settings
+# Pageviews settings
 pageviews:
   provider: # now only supports 'goatcounter'
 
@@ -80,8 +84,8 @@ pageviews:
 #
 # Available options:
 #
-#     light — Use the light color scheme
-#     dark — Use the dark color scheme
+#     light  - Use the light color scheme
+#     dark   - Use the dark color scheme
 #
 theme_mode: dark # [light | dark]
 
@@ -93,8 +97,7 @@ theme_mode: dark # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: /assets/img/shun-content/LinkedinPFP.jpeg
-default_post_cover: /assets/img/shun-content/default-post-cover.svg
+avatar: "/assets/img/ShunAvatar.png"
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
@@ -104,18 +107,18 @@ social_preview_image: # string, local or CORS resources
 toc: true
 
 comments:
-  # Global switch for the post-comment system. Keeping it empty means disabled.
+  # Global switch for the post comment system. Keeping it empty means disabled.
   provider: # [disqus | utterances | giscus]
   # The provider options are as follows:
   disqus:
-    shortname: # fill with the Disqus shortname. › https://help.disqus.com/en/articles/1717111-what-s-a-shortname
+    shortname: 5hun # fill with the Disqus shortname. › https://help.disqus.com/en/articles/1717111-what-s-a-shortname
   # utterances settings › https://utteranc.es/
-  utterances:
-    repo: # <gh-username>/<repo>
-    issue_term: # < url | pathname | title | ...>
+  #utterances:
+  # repo: # <gh-username>/<repo>
+  # issue_term: # < url | pathname | title | ...>
   # Giscus options › https://giscus.app
   giscus:
-    repo: # <gh-username>/<repo>
+    repo:
     repo_id:
     category:
     category_id:
@@ -134,9 +137,9 @@ assets:
     env: # [development | production]
 
 pwa:
-  enabled: false # The option for PWA feature (installable)
+  enabled: true # the option for PWA feature (installable)
   cache:
-    enabled: true # The option for PWA offline cache
+    enabled: true # the option for PWA offline cache
     # Paths defined here will be excluded from the PWA cache.
     # Usually its value is the `baseurl` of another website that
     # shares the same domain name as the current website.
@@ -144,6 +147,13 @@ pwa:
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
 
 paginate: 10
+
+# Jekyll Plugins
+plugins:
+  - jekyll-paginate
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-archives
 
 # The base URL of your site
 baseurl: ""
@@ -159,7 +169,7 @@ kramdown:
     span:
       line_numbers: false
     block:
-      line_numbers: true
+      line_numbers: false
       start_line: 1
 
 collections:
@@ -191,6 +201,15 @@ defaults:
     values:
       layout: page
       permalink: /:title/
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
+  - scope:
+      path: assets/js/dist
+    values:
+      swcache: true
 
 sass:
   style: compressed
@@ -203,19 +222,16 @@ compress_html:
   blanklines: false
   ignore:
     envs: [development]
-    tags: [pre, code]
 
 exclude:
   - "*.gem"
   - "*.gemspec"
-  - design-reference
   - docs
   - tools
   - README.md
   - LICENSE
-  - purgecss.js
   - "*.config.js"
-  - "package*.json"
+  - package*.json
 
 jekyll-archives:
   enabled: [categories, tags]
