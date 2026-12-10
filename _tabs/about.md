@@ -22,14 +22,20 @@ I'm a regular CTF participant, continually developing defensive and offensive se
 
 ## Certifications
 
-- ISC2 CC
-- C3SA
-- CMAB
-- CRTA
-- CTIGA
-- NSE2
-- PUPPET
-- SC-200
+<div class="certifications-grid">
+  {% assign certification_files = site.static_files | sort: "path" %}
+  {% for certification in certification_files %}
+    {% if certification.path contains "/certifications/" %}
+      {% assign extension = certification.extname | downcase %}
+      {% if extension == ".jpg" or extension == ".jpeg" or extension == ".png" or extension == ".gif" or extension == ".webp" %}
+        <figure class="certification-item">
+          <img src="{{ certification.path | relative_url }}" alt="{{ certification.name }} certification" loading="lazy">
+        </figure>
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+  <div class="certification-text">ISC2 CC</div>
+</div>
 
 ## Achievements
 

@@ -120,6 +120,10 @@ img{max-width:100%}
 .prose li::marker{color:var(--y);font-family:var(--m)}
 .prose hr{border:0;border-top:2px dashed var(--line);margin:36px 0}
 .prose img{display:block;height:auto;margin:22px auto;border:var(--bd);box-shadow:var(--sh);background:var(--code)}
+.certifications-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px auto;max-width:800px}
+.certification-item{margin:0;border:var(--bd);background:var(--card);box-shadow:var(--sh);overflow:hidden}
+.certification-item img{display:block;width:100%;height:auto;margin:0;border:0;box-shadow:none;background:var(--card)}
+.certification-text{display:flex;align-items:center;justify-content:center;min-height:64px;padding:16px;border:var(--bd);color:var(--blue);font-weight:700;text-align:center}
 .prose em{color:var(--soft)}
 .prose :not(pre)>code{font-family:var(--m);font-size:.82em;background:var(--inv);color:var(--y);padding:1px 6px;border:1.5px solid var(--line);word-break:break-word}
 .prose blockquote{border:var(--bd);border-left:8px solid var(--pink);background:var(--inv);padding:14px 18px;margin:24px 0;box-shadow:5px 5px 0 var(--shc)}
@@ -208,3 +212,4 @@ img{max-width:100%}
   .list a{grid-template-columns:1fr}
   .prose{font-size:17px}
 }
+@media (max-width:480px){.certifications-grid{grid-template-columns:1fr}}
