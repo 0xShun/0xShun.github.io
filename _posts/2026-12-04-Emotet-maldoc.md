@@ -8,6 +8,7 @@ tags:
   - vba
 image: /assets/img/staticmaldoc.jpeg
 summary: Static analysis of an Emotet Word OLE2 document, tracing macro execution and deobfuscating an embedded payload. This report follows the chain from OLE stream triage and VBA/P-code inspection to UserForm delimiter stripping, WMI process spawning, and a multi-URL PowerShell downloader dropping
+description: Static analysis of an Emotet Word document traces its obfuscated VBA macro, embedded UserForm payload, WMI process creation, and PowerShell downloader.
 ---
 # Executive Summary
 

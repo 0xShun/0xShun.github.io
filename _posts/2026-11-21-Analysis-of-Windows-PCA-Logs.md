@@ -8,6 +8,7 @@ tags:
   - post-exploitation
 image: /assets/img/pca-logs.jpeg
 summary: An investigation into the compromise of a Windows 11 workstation using Program Compatibility Assistant (PCA) logs to reconstruct post-exploitation activity. This writeup follows the intrusion from initial utility staging and data archiving to command-line execution, cloud exfiltration, and anti-forensic file wiping.
+description: Forensic analysis of Windows 11 PCA logs reconstructs post-compromise execution, data staging, cloud exfiltration, and anti-forensic file wiping.
 ---
 
 ## Executive Summary

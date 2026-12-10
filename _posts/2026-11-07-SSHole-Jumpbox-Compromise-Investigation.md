@@ -9,6 +9,7 @@ tags:
   - DFIR
 image: /assets/img/sshole.jpeg
 summary: "An investigation into the compromise of dev-jumpbox, an Alpine Linux 3.24.3 host, through SSHole (CVE-2026-123158), an OpenSSH password authentication bypass affecting musl-based systems without PAM. This writeup follows the attack from the exposed service account to the activity that followed: a port sweep of the local subnet, a remotely fetched script, and the exfiltration and shredding of forensic evidence"
+description: A DFIR investigation into an Alpine Linux jumpbox compromised through SSHole (CVE-2026-123158), tracing subnet scans, a fetched script, data exfiltration, and evidence destruction.
 ---
 # Summary 
 
