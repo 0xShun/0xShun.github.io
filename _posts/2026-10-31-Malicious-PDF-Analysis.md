@@ -6,7 +6,7 @@ tags:
   - PDF
   - PowerShell
   - WMI
-image: "/assets/img/shun-content/malicious-pdf.jpeg"
+image: "/assets/img/malicious-pdf.jpeg"
 summary: "An investigation into a malicious PDF that stages files and establishes persistence."
 description: Analysis of a malicious PDF reveals a PowerShell execution chain, document staging, data exfiltration, and WMI persistence.
 ---

@@ -1,9 +1,16 @@
 ---
 layout: default
 ---
-<div class="wrap">
-  <div class="page-head"><h1>{{ page.title }}</h1></div>
-  <div class="boxed"><div class="prose">
-{{ content }}
-  </div></div>
+
+<div class="page-container{% if page.url == '/posts/' %} page-container-wide{% endif %}{% if page.full_width %} page-container-full-width{% endif %}">
+  <div class="hero" style="padding: 2rem;">
+    <h1 class="hero-title" style="font-size: 2.5rem;">{{ page.title }}</h1>
+    {% if page.description %}
+      <p class="hero-description">{{ page.description }}</p>
+    {% endif %}
+  </div>
+
+  <div class="page-content">
+    {{ content }}
+  </div>
 </div>
