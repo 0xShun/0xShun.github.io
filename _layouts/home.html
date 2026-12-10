@@ -1,131 +1,46 @@
 ---
 layout: default
 ---
-
-<!-- Hero Section with Side-by-Side Layout -->
-<div class="hero">
-  <div class="hero-split-container">
-    <!-- Left: Logo -->
-    <div class="hero-logo-section">
-      <img src="{{ '/assets/img/LinkedinPFP.jpeg' | relative_url }}" alt="Hacker Logo" class="hero-logo" loading="eager">
-    </div>
-    
-    <!-- Right: Typing Code Animation -->
-    <div class="hero-code-section">
-      <pre class="typing-code"><code id="typingCode"></code></pre>
-    </div>
-    <div class="mobile-hero">
-      <div class="mobile-profile">
-        <img src="{{ '/assets/img/LinkedinPFP.jpeg' | relative_url }}" alt="Shun" class="mobile-profile-image" loading="eager">
-        <h1 class="mobile-profile-name">Shun</h1>
-      </div>
-      <div class="mobile-hero-actions">
-        <a class="accent-bg" href="{{ '/posts/' | relative_url }}">View writeups</a>
-        <a href="{{ '/projects/' | relative_url }}">View projects</a>
-      </div>
-    </div>
+<section class="wrap hero">
+  <div>
+    <h1>Researching <mark>threats</mark>, DFIR, and malware.</h1>
+    <p>I'm Shawn, a cybersecurity professional interested in digital forensics, malware reverse engineering, binary analysis, and machine learning for cybersecurity.</p>
   </div>
-</div>
-
-<!-- Recent Posts -->
-<section class="home-latest-posts" aria-labelledby="latest-posts-title">
-  <h2 id="latest-posts-title" class="home-section-title">Latest Posts</h2>
-
-  {% assign posts = site.posts %}
-  <div class="home-post-carousel" data-home-carousel>
-    <div class="home-post-carousel-stage" data-carousel-stage role="region" aria-label="Latest posts carousel" aria-roledescription="carousel" tabindex="0">
-      <div id="latest-posts-slides" class="home-post-carousel-track">
-        {% for post in posts %}
-          <article
-            class="home-post-slide{% if forloop.first %} is-active{% else %} is-hidden{% endif %}"
-            data-carousel-slide
-            aria-roledescription="slide"
-            aria-label="Slide {{ forloop.index }} of {{ posts.size }}"
-            aria-hidden="{% if forloop.first %}false{% else %}true{% endif %}"
-            {% unless forloop.first %}inert{% endunless %}>
-            <h3 class="card-title">
-              <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-            </h3>
-
-            <div class="card-meta">
-              <time class="card-meta-item" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %d, %Y" }}</time>
-            </div>
-
-            {% assign post_description = post.summary | strip %}
-            {% if post_description == empty %}
-              {% assign post_description = post.excerpt | strip_html | strip %}
-            {% endif %}
-            {% if post_description == empty %}
-              {% assign post_description = "No description available." %}
-            {% endif %}
-
-            <p class="home-post-description">{{ post_description | escape }}</p>
-          </article>
-        {% endfor %}
-      </div>
-    </div>
-    <div class="home-carousel-controls">
-      <button class="home-carousel-control home-carousel-previous" type="button" data-carousel-previous aria-label="Previous post" aria-controls="latest-posts-slides">
-        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M19 12H5"></path>
-          <path d="m12 19-7-7 7-7"></path>
-        </svg>
-      </button>
-      <button class="home-carousel-control home-carousel-next" type="button" data-carousel-next aria-label="Next post" aria-controls="latest-posts-slides">
-        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M5 12h14"></path>
-          <path d="m12 5 7 7-7 7"></path>
-        </svg>
-      </button>
-    </div>
-    <p class="home-carousel-status visually-hidden" aria-live="polite" aria-atomic="true"></p>
+  <div class="id">
+    <img src="{{ site.avatar | relative_url }}" alt="Shawn Michael Sudaria">
+    <div class="row"><span>NAME</span><b>Shawn Michael Sudaria</b></div>
+    <div class="row"><span>ROLE</span><span>Cybersecurity Research</span></div>
+    <div class="row"><span>FOCUS</span><span>DFIR / Threat Research / Malware</span></div>
+    <div class="row"><span>INTERESTS</span><b>Android Malware / ML in Cybersecurity</b></div>
   </div>
+</section>
 
-  <div class="home-view-all-posts-wrap">
-    <a href="{{ '/posts' | relative_url }}" class="home-view-all-posts">
-      <svg class="home-view-all-posts-sparkle" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 3l1.55 5.45L19 10l-5.45 1.55L12 17l-1.55-5.45L5 10l5.45-1.55L12 3z"></path>
-        <path d="M19 14l.8 2.2L22 17l-2.2.8L19 20l-.8-2.2L16 17l2.2-.8L19 14z"></path>
-      </svg>
-      <span>View All Posts</span>
-      <svg class="home-view-all-posts-arrow" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="m9 18 6-6-6-6"></path>
-      </svg>
+<div class="wrap">
+{%- assign posts = site.posts -%}
+{%- assign f = posts.first -%}
+{%- if f -%}
+  {%- include dbg-meta.html post=f -%}
+  <a class="big" href="{{ f.url | relative_url }}">
+    <div class="im"><img src="{{ p_img | relative_url }}" alt="{{ f.title | escape }}"><span class="sticker">NEW DROP!</span></div>
+    <div class="tx"><span class="cat">{{ p_cat }}</span><h2>{{ f.title }}</h2><p>{{ p_desc }}</p>
+      <div class="more"><span>{{ f.date | date: '%d %b %Y' }} / {{ p_mins }} MIN</span><span>READ →</span></div></div>
+  </a>
+
+  {%- assign cats = '' | split: '' -%}
+  {%- for p in posts offset:1 -%}{%- assign c = p.categories | last | default: 'Research' -%}{%- unless cats contains c -%}{%- assign cats = cats | push: c -%}{%- endunless -%}{%- endfor -%}
+  <div class="sh"><h3>ALL RESEARCH</h3>
+    <div class="filters" id="flt"><button class="on" data-c="*">ALL</button>{% for c in cats %}<button data-c="{{ c | slugify }}">{{ c }}</button>{% endfor %}</div>
+  </div>
+  <div class="grid" id="grid">
+  {%- for p in posts offset:1 -%}
+    {%- include dbg-meta.html post=p -%}
+    <a class="c" href="{{ p.url | relative_url }}" data-c="{{ p_cat | slugify }}">
+      <div class="im"><img src="{{ p_img | relative_url }}" alt="{{ p.title | escape }}" loading="lazy"></div>
+      <div class="bd"><span class="cat">{{ p_cat }}</span><h4>{{ p.title }}</h4><p>{{ p_desc }}</p>
+        <div class="ft"><span>{{ p.date | date: '%d %b %Y' }}</span><span>{{ p_mins }} MIN →</span></div></div>
     </a>
+  {%- endfor -%}
   </div>
-</section>
-
-<!-- Featured Sections -->
-<section style="margin-top: 4rem;">
-  <div class="home-featured-grid">
-    
-    <!-- Projects -->
-    <div class="card">
-      <h3 class="card-title" style="color: var(--accent-primary);">
-        Projects
-      </h3>
-      <p class="card-excerpt">
-        Explore my cybersecurity, IoT, and data science projects. From malware analysis to network security implementations.
-      </p>
-      <a href="{{ '/projects' | relative_url }}" style="color: var(--accent-primary); text-decoration: none; font-weight: bold;">
-        View Projects →
-      </a>
-    </div>
-    
-    <!-- Categories -->
-    <div class="card">
-      <h3 class="card-title" style="color: var(--accent-primary);">
-        Categories
-      </h3>
-      <p class="card-excerpt">
-        Browse posts by category: CTF writeups, malware analysis, DFIR, reverse engineering, and more.
-      </p>
-      <a href="{{ '/categories' | relative_url }}" style="color: var(--accent-primary); text-decoration: none; font-weight: bold;">
-        Browse Categories →
-      </a>
-    </div>
-    
-  </div>
-</section>
-
-{{ content }}
+  <p class="empty" id="empty">// only the featured post lives here</p>
+{%- endif -%}
+</div>

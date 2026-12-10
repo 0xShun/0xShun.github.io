@@ -5,7 +5,7 @@ categories:
   - Windows-Forensics
 tags:
   - MFT-Analysis
-image: /assets/img/stager-in-mft.jpeg
+image: /assets/img/shun-content/stager-in-mft.jpeg
 summary: "An investigation into a phishing compromise of the internal user on a Windows host, reconstructed from a single $MFT file. This report follows the attack from a ZIP downloaded through a Google-hosted link to the activity that followed: a nested archive, a batch-file stager, and a PowerShell cradle contacting a remote C2, whose contents were recovered directly from an MFT-resident record"
 description: MFT forensic analysis reconstructs a phishing compromise from a downloaded ZIP and nested archive to a batch-file stager and PowerShell C2 connection.
 ---

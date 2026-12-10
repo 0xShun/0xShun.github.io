@@ -87,15 +87,15 @@ In terms of resources used for teaching or supporting their children's English l
 
 ## Autonomous Strategy Development {#autonomous-strategy}
 
-![Teaching Strategy Chart](/assets/img/mother-teaching-1.png)
+![Teaching Strategy Chart](/assets/img/shun-content/mother-teaching-1.png)
 
 Over three-quarters of mothers—24 out of 31 respondents (77.4%)—report that they developed their own English-teaching techniques either from personal educational experience (15; 48.4%) or by consulting informal online resources (9; 29.0%), rather than through any formal instruction. Despite this resourcefulness, most of these self-taught mothers rate their teaching confidence as only moderate (23 of the full sample, 74.2%, scored themselves 3 or 4 out of 5). By offering structured training that (a) explicitly recognizes the 77.4% of mothers' existing, self-devised strategies and (b) introduces research-backed methodologies, programs can validate what is already working, replace less effective habits, and boost overall teaching confidence.
 
 ## Training Interest and Scheduling Constraints {#training-interest}
 
-![Training Interest Chart](/assets/img/mother-teaching-2.png)
+![Training Interest Chart](/assets/img/shun-content/mother-teaching-2.png)
 
-![Scheduling Preferences Chart](/assets/img/mother-teaching-3.png)
+![Scheduling Preferences Chart](/assets/img/shun-content/mother-teaching-3.png)
 
 A clear majority—26 out of 31 mothers (83.9%)—expressed interest in receiving formal training on how to teach English to their children at home, while the remaining 5 (16.1%) responded with "Maybe." When it comes to scheduling preferences, the most popular option was weekend afternoons, chosen by 12 mothers (38.7%). This was followed by weekend mornings (7; 22.6%), weekday afternoons (6; 19.4%), and weekday mornings (3; 9.7%). A small group of mothers provided less specific responses, including one who cited "during vacant time," another who selected both weekday mornings and afternoons, and one who indicated a desire to attend but currently lacks the time. These scheduling constraints suggest a need for flexibility in program delivery. Offering modular, asynchronous training—through short video lessons, mobile-friendly micro-courses, or printable guides—would allow mothers to participate on their own time. This approach maximizes accessibility and encourages greater participation, even among those balancing household, work, and caregiving responsibilities.
 
