@@ -25,6 +25,86 @@
     });
   }
 
+  var article = document.querySelector('.art');
+  if (article) {
+    var viewer = document.createElement('dialog');
+    viewer.className = 'image-viewer';
+    viewer.setAttribute('aria-label', 'Image preview');
+
+    var panel = document.createElement('div');
+    panel.className = 'image-viewer-panel';
+
+    var closeButton = document.createElement('button');
+    closeButton.type = 'button';
+    closeButton.className = 'image-viewer-close';
+    closeButton.textContent = 'CLOSE';
+    closeButton.setAttribute('aria-label', 'Close image preview');
+
+    var viewerImage = document.createElement('img');
+    viewerImage.className = 'image-viewer-image';
+
+    var caption = document.createElement('p');
+    caption.className = 'image-viewer-caption';
+
+    panel.appendChild(closeButton);
+    panel.appendChild(viewerImage);
+    panel.appendChild(caption);
+    viewer.appendChild(panel);
+    document.body.appendChild(viewer);
+
+    var openViewer = function (image) {
+      viewerImage.src = image.currentSrc || image.src;
+      viewerImage.alt = image.alt;
+      caption.textContent = image.alt || '';
+      caption.hidden = !image.alt;
+      viewer.showModal();
+      closeButton.focus();
+    };
+
+    closeButton.addEventListener('click', function () { viewer.close(); });
+    viewer.addEventListener('cancel', function (e) {
+      e.preventDefault();
+      viewer.close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && viewer.open) {
+        e.preventDefault();
+        viewer.close();
+      }
+    }, true);
+    viewer.addEventListener('click', function (e) {
+      if (e.target === viewer || e.target === panel) viewer.close();
+    });
+
+    [].forEach.call(article.querySelectorAll('.cover, .prose img'), function (image) {
+      var trigger = image.closest('a') || image;
+      trigger.classList.add('image-viewer-trigger');
+      trigger.setAttribute('aria-haspopup', 'dialog');
+      trigger.setAttribute('aria-label', 'Enlarge image: ' + (image.alt || 'image'));
+      if (trigger === image) {
+        image.tabIndex = 0;
+        image.setAttribute('role', 'button');
+      }
+    });
+
+    article.addEventListener('click', function (e) {
+      var trigger = e.target.closest('.image-viewer-trigger');
+      if (!trigger || !article.contains(trigger)) return;
+
+      var image = trigger.tagName === 'IMG' ? trigger : trigger.querySelector('img');
+      if (!image) return;
+      if (trigger.tagName === 'A') e.preventDefault();
+      openViewer(image);
+    });
+
+    article.addEventListener('keydown', function (e) {
+      if (e.target.tagName !== 'IMG' || !e.target.classList.contains('image-viewer-trigger')) return;
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      e.preventDefault();
+      openViewer(e.target);
+    });
+  }
+
   var prose = $('prose');
   if (prose) {
     // numbered h2 badges
