@@ -8,6 +8,7 @@ tags:
   - Pwn
   - buffer-overflow
   - xss
+image: /assets/img/shun-content/buckeye.jpeg
 ---
 So whilst travelling back home, I had time on my hands since I arrived at the airport 5 HOURS early because I thought the traffic would be bad \*turns out it was ok.
 
