@@ -3,6 +3,27 @@
 # Add a short description to show details on the Labs page.
 ---
 labs:
+- title: FortySeven
+  descriptions: Dissect a suspected Mysterious Elephant cyber espionage malware sample—using artifacts provided by the Knownsec 404 Team—to uncover its capabilities, behavior, and ultimate objective.
+  area:
+  - Malware Analysis
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1971
+  completed: '2026-12-14'
+- title: Phantom
+  descriptions: Analyze a memory dump from a Linux server exhibiting suspicious outbound traffic and tampered diagnostics to uncover rootkit activity, map its capabilities, and document indicators of compromise.
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1332
+  completed: '2026-12-06'
+- title: MalDoc101
+  descriptions: Threat actors often use living-off-the-land (LOTL) techniques, such as executing PowerShell, to advance their attacks and move away from macro code. This challenge aims to demonstrate how you can quickly analyze artifacts to extract important indicators of compromise (IOCs). The focus of this exercise is on static analysis techniques. As a security blue team analyst, analyze the provided artifacts and answer the questions.
+  area:
+  - Malware Analysis
+  platform: Cyberdefenders.org
+  url: https://cyberdefenders.org/blueteam-ctf-challenges/achievements/Shun/maldoc101/ 
+  completed: '2026-12-04'
 - title: RouteCause
   descriptions: Trace a suspicious routing change through host and network evidence to determine the cause of the incident.
   area:
@@ -374,23 +395,4 @@ labs:
   platform: Tryhackme
   url: https://tryhackme.com/room/justavpnlogin
   completed: '2026-09-12'
-- title: TaskForce
-  descriptions: This challenge record is incomplete, with no platform, link, or scenario details currently available.
-  area: []
-  platform: ''
-  url: ''
-  completed: ''
-- title: Kernel Sheild
-  descriptions: Reverse-engineer a Windows kernel driver to understand its exposed control interface and assess its behavior.
-  area:
-  - Malware
-  platform: Malops.io
-  url: https://malops.io/challenges/kernel-shield
-  completed: ''
-- title: SmartyPants
-  descriptions: Review digital-forensic artifacts to reconstruct suspicious activity and identify indicators relevant to the incident.
-  area:
-  - DFIR
-  platform: HackTheBox
-  url: ''
-  completed: ''
+
