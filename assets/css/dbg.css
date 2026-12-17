@@ -177,6 +177,7 @@ img{max-width:100%}
 .page-head h1{font-size:clamp(40px,7vw,90px);line-height:.9;letter-spacing:-.05em;text-transform:uppercase}
 .page-head h1 mark{background:var(--y);color:var(--on);padding:0 .08em}
 .page-head p{font-family:var(--m);color:var(--soft);margin-top:20px}
+.labs-page{max-width:1600px}
 .list{border-top:var(--bd);margin-top:30px}
 .list a{display:grid;grid-template-columns:130px 1fr auto;gap:18px;align-items:baseline;padding:16px 4px;border-bottom:2px dashed var(--line)}
 .list a:hover{background:var(--card)}
