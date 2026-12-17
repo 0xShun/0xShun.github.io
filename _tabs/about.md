@@ -1,16 +1,16 @@
 ---
 # the default layout is 'page'
 title: About
-description: Learn about Shawn Michael Sudaria's interests in cybersecurity, digital forensics, and malware analysis.
+description: Learn about Shawn Michael Sudaria's interests in cybersecurity engineering, digital forensics, and malware analysis.
 icon: fas fa-info-circle
 order: 4
 ---
 
 # Shawn Michael Sudaria
 
-I'm a cybersecurity professional interested in **malware reverse engineering**, **digital forensics and incident response (DFIR)**, and **binary analysis**, with an interest in applying machine learning to cybersecurity.
+I'm a cybersecurity professional with a focus on **malware reverse engineering**, **digital forensics and incident response (DFIR)**, **binary analysis**, and **security engineering** with an interest in applying machine learning to cybersecurity.
 
-I'm a regular CTF participant, continually developing defensive and offensive security skills. My current interests include Android malware and using AI models for on-device malware detection.
+Recently I have been interested in Android malware, specially Trojans(which is most android malware), and I've been contemplating a miniature model or cloud hosted model for detecting mobile based malware.
 
 ## Areas of interest
 
@@ -18,7 +18,6 @@ I'm a regular CTF participant, continually developing defensive and offensive se
 - Digital forensics and incident response
 - Binary analysis
 - Machine learning applications in cybersecurity
-- IoT security and data analytics
 
 ## Certifications
 
