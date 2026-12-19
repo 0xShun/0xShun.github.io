@@ -3,6 +3,13 @@
 # Add a short description to show details on the Labs page.
 ---
 labs:
+- title: CincoDeTiburon
+  descriptions: Leveraged Wireshark 5.0 new feature, process metadata (name, PID, PPID, command line) to trace an externally downloaded binary spawned by firefox.exe that migrated into explorer.exe, then recovered and XOR-decrypted the PowerShell exfiltration payload of SECRET.txt
+  area:
+  - DFIR
+  platform: HackTheBox
+  url: https://labs.hackthebox.com/achievement/sherlock/3351819/1974
+  completed: '2026-12-19'
 - title: FortySeven
   descriptions: Dissect a suspected Mysterious Elephant cyber espionage malware sample—using artifacts provided by the Knownsec 404 Team—to uncover its capabilities, behavior, and ultimate objective.
   area:
